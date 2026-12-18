@@ -1,41 +1,12 @@
-![Titan Business Operating System — modular Laravel business platform with shared domains, bounded AI execution, and verifiable module health](docs/images/titan-bos-banner.svg)
+# Titan-Business-Operating-System — Titan Zero integration reference
 
-<div align="center">
+**Current repository role | 18 December 2026:** retained source, design and verification evidence for the one native [Titan Zero platform](https://github.com/Masterleeaus/Titan-Zero) at https://titanzero.pro. Laravel domain modules, service lifecycle, governed AI, field PWA and finance source. Reuse compatible full modules, not another customer-facing Laravel product. No separate product launch, signup, subscription, customer record writer or model runtime. Existing source is not proof of live integration; preserve it until native acceptance, data reconciliation, licence review and rollback are verified.
 
-# Titan Business Operating System
+## Current product contract
+[Titan Zero roadmap #615](https://github.com/Masterleeaus/Titan-Zero/issues/615) and [integration owner #864](https://github.com/Masterleeaus/Titan-Zero/issues/864) govern delivery. One Business/Field/Customer adaptive experience, persistent chat plus structured screens, website popup/embedded/optional PWA, canonical enquiry → quote → booking/job → completion → invoice/payment and retention. Phone/email/SMS/WhatsApp and supported channels use customer-owned accounts/direct billing. Independent Free Scheduling & Enquiries Manager remains local and zero-hosted-cost; paid Assistant is reactive, Team governed proactive. Zero constructs, Infinity challenges and proposes an alternative, Unity synthesises both proposals, Variation offers economically viable choices. No Central/Logto or duplicated authority. Preserve original tests, source provenance, secure tool/tenant boundaries, and verified evidence; do not revive a historical product direction.
 
-**A modular Laravel business operating system that combines shared operational domains with bounded multi-provider AI execution, module health verification, and field-oriented application surfaces.**
-
-*Engineering focus: one shared domain core, inspectable AI tool execution, verifiable module boundaries, and configuration-driven service workflows.*
-
-[![CI](https://github.com/Masterleeaus/Titan-Business-Operating-System/actions/workflows/ci.yml/badge.svg)](https://github.com/Masterleeaus/Titan-Business-Operating-System/actions/workflows/ci.yml)
-![PHP](https://img.shields.io/badge/PHP-8.4-777BB4?logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-12-FF2D20?logo=laravel&logoColor=white)
-![Filament](https://img.shields.io/badge/Filament-4-FDAE4B)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-
-[Architecture](docs/architecture.md) · [Evaluation](docs/evaluation.md) · [Documentation](docs/README.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)
-
-</div>
-
----
-
-## Overview
-
-Titan Business Operating System is a modular Laravel application for service-business operations.
-
-Instead of splitting scheduling, finance, communications, field work, documents, administration, and AI assistance into unrelated applications, the repository brings them into one shared domain core with module-owned services, migrations, events, jobs, Filament resources, and PWA-oriented interfaces.
-
-The codebase currently demonstrates four important engineering ideas:
-
-- **bounded multi-provider AI execution** — OpenAI-compatible, Anthropic, and Gemini drivers normalise into one assistant/tool loop
-- **module health verification** — installable modules expose post-install verification that can fail CI
-- **shared operational domains** — finance, field operations, communications, documents, people, quality, and integrations live behind one Laravel application boundary
-- **configuration-driven product surfaces** — interfaces and vertical behaviour are layered over shared domain code rather than requiring a full backend fork per vertical
-
-> **Core principle:** business state should remain ordinary, inspectable application state even when AI is involved.
-
----
+## Source engineering and verification reference
+The following describes this repository's own source and dated test observations, not active Titan Zero product scope or verified production availability. Local test/inspection instructions are for donor evaluation only; native integration belongs to the owning Titan Zero issue.
 
 ## Measured evidence
 
