@@ -1,3 +1,5 @@
+> **Current portfolio role — source donor, not a separate customer product.** Business engine source donor: reuse applicable complete domain modules and bounded AI contracts through native Titan Zero interfaces; Laravel remains a reference implementation, not a production dependency. The sole production business application is [Titan Zero](https://github.com/Masterleeaus/Titan-Zero), governed by its [final architecture](https://github.com/Masterleeaus/Titan-Zero/blob/main/docs/FINAL_PRODUCT_ARCHITECTURE.md). Preserve original source, tests, licensing and provenance. The engineering description below documents this donor, not an independent launch or deployment mandate.
+
 ![Titan Business Operating System — modular Laravel business platform with shared domains, bounded AI execution, and verifiable module health](docs/images/titan-bos-banner.svg)
 
 <div align="center">
